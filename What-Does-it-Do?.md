@@ -1,2 +1,1 @@
 Once everything is setup, the project enables you to text certain commands to it, which returns certain info or does certain things (If you would like to see the list of commands, look at the "List of Commands" Wiki page). There is only 1 command as of Alpha v0.0.0.1, but this is because it's being organized and many methods to be used in the different commands are being added, along with security features, command arguments, and speed.
-- Nabakin
